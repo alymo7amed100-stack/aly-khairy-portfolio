@@ -6,12 +6,12 @@ Vocabulary for Ali Khairy's independent offerings to mobile software technicians
 
 **Technician**: A mobile software professional using the tools and services in their own work.
 
-**ACU iCloud Pro**: The Windows product through which technicians check devices and submit iCloud removal requests for Clean devices.
+**ACU iCloud Pro**: The Windows product through which technicians submit iCloud removal requests for Clean devices. Do not check the device before submitting.
 
 **Clean device**: The device eligibility category accepted for ACU review. This category alone does not guarantee approval.
 _Avoid_: Guaranteed unlock
 
-**Device check**: The free eligibility check available through ACU before submitting a service request.
+**Device check**: Do not check the device before submitting. There is no free service that tells whether a device is Clean or Lost, and checking itself can cause support to reject the device.
 
 **Rejection refund**: The 100% refund promised when an ACU service request is rejected.
 _Avoid_: Success guarantee

@@ -25,7 +25,7 @@ test('all internal links resolve and outbound links use HTTPS', () => {
   }
 });
 test('trust statements and no artificial contact gate', () => {
-  for (const term of ['40 أداة', '100%', 'مجانًا', 'Clean فقط', 'السعر حسب الموديل'])
+  for (const term of ['40 أداة', '100%', 'ما تفحصش الجهاز قبل الإرسال', 'Clean فقط', 'السعر حسب الموديل'])
     assert.ok(html.includes(term), term);
   assert.ok(!html.includes('stat-symbol'));
   assert.doesNotMatch(html, /<form|<iframe|<img|mailto:|tel:/i);
